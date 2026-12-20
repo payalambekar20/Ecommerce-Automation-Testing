@@ -9,6 +9,7 @@
             <class name="com.Ecommerce.EcommerceAutomation.ProductTest"/>
             <class name="com.Ecommerce.EcommerceAutomation.CartTest"/>
             <class name="com.Ecommerce.EcommerceAutomation.LogoutTest"/>
+            <class name="com.Ecommerce.EcommerceAutomation.InvalidLoginTest"/>
         </classes>
     </test>
 
